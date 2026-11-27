@@ -1,4 +1,4 @@
-# 👋 Hi, I'm [Frank] [Mugisha]!
+# 👋 Hi, I'm Frank Mugisha!
 
 ## 🚀 About Me
 I'm a junior developer and aspiring tech entrepreneur with a strong passion for the tech industry. I'm constantly learning and exploring new frontend and backend technologies, as well as AI literacy, to turn innovative ideas into impactful projects.
