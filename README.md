@@ -1,16 +1,15 @@
-## Hi there 👋
+# 👋 Hi, I'm [Frank] [Mugisha]!
 
-<!--
-**fmugisha6/fmugisha6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+I'm a junior developer and aspiring tech entrepreneur with a strong passion for the tech industry. I'm constantly learning and exploring new frontend and backend technologies, as well as AI literacy, to turn innovative ideas into impactful projects.
+## 💻 Languages
+- **Programming:** JavaScript, Python, SQL, HTML/CSS, Java, C++
+- **Spoken:** English, French (Intermediate)*
 
-Here are some ideas to get you started:
+## 🛠️ Technologies & Tools
+- **Frontend:** React, JavaScript, HTML, CSS
+- **Tools:** Git, GitHub, VS Code, Linux
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 Currently Learning
+- Javascript and its frameworks
+- Python & SQL
